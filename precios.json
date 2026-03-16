@@ -1,0 +1,12 @@
+{
+  "items": [
+    {"id": "stand", "nombre": "Stand (por m² por día)", "precio_por_m2_por_dia": 290000, "precio_letras_unitario": "DOSCIENTOS NOVENTA MIL PESOS COLOMBIANOS", "es_stand": true},
+    {"id": "souvenirs", "nombre": "Souvenirs con logo empresa", "precio": 470000, "precio_letras": "CUATROCIENTOS SETENTA MIL PESOS COLOMBIANOS"},
+    {"id": "pendon_sin_stand", "nombre": "Pendón y pendón digital (sin stand)", "precio": 470000, "precio_letras": "CUATROCIENTOS SETENTA MIL PESOS COLOMBIANOS"},
+    {"id": "pendon_auditorio", "nombre": "Pendón Auditorio Fundadores", "precio": 570000, "precio_letras": "QUINIENTOS SETENTA MIL PESOS COLOMBIANOS"},
+    {"id": "post_ig", "nombre": "Post Instagram", "precios_ig": {"principal": 415000, "secundaria": 315000}, "red": "instagram"},
+    {"id": "reel_ig", "nombre": "Reel Instagram", "precios_ig": {"principal": 470000, "secundaria": 355000}, "red": "instagram"},
+    {"id": "tiktok", "nombre": "TikTok", "precio": 500000, "precio_letras": "QUINIENTOS MIL PESOS COLOMBIANOS", "red": "tiktok"},
+    {"id": "historia", "nombre": "Historia Instagram", "precios_ig": {"principal": 300000, "secundaria": 200000}, "red": "instagram"}
+  ]
+}
